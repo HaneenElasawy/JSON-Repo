@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library id="LIB-001" type="public">
+
+    <!-- Library Information -->
+    <location city="Cairo" area="6 October">
+        <address>6 October, Cairo</address>
+        <!-- empty element example -->
+        <gps/>
+    </location>
+
+    <description>
+        <![CDATA[
+          Library serving the community with good books and resources.
+          Note: Use <silent mode> & respect the rules.
+        ]]>
+    </description>
+
+    <librarian id="EMP-01">
+        <name>Mostafa Khalifa</name>
+        <!-- empty element example -->
+        <email/>
+    </librarian>
+
+    <books>
+
+        <!-- Book 1 -->
+        <book isbn="111" category="programming" level="beginner">
+            <title>Programming</title>
+            <author nationality="egyptian">Ahmed Salem</author>
+
+            <preface>
+                <![CDATA[
+                  This book provides an introduction to programming concepts for beginners.
+                ]]>
+            </preface>
+
+            <parts>
+                <part id="1">
+                    <title>Fundamentals</title>
+
+                    <chapters>
+
+                        <chapter num="1" pages="20">
+                            <title>Getting Started</title>
+                            <summary>Introduction to basic programming concepts</summary>
+
+                            <sections>
+                                <section id="1.1">
+                                    <paragraph>Programming is the process of creating instructions for computers.</paragraph>
+                                    <paragraph>It requires logical thinking and problem-solving skills.</paragraph>
+                                </section>
+
+                                <section id="1.2">
+                                    <paragraph>Different programming languages serve different purposes.</paragraph>
+                                </section>
+                            </sections>
+                        </chapter>
+
+                        <chapter num="2" pages="15">
+                            <title>Variables and Data Types</title>
+                            <summary>Understanding how to store and manipulate data</summary>
+
+                            <sections>
+                                <section id="2.1">
+                                    <paragraph>Variables are containers for storing data values.</paragraph>
+                                </section>
+                            </sections>
+                        </chapter>
+
+                    </chapters>
+                </part>
+            </parts>
+        </book>
+
+        <!-- Book 2 -->
+        <book isbn="222" category="database" level="beginner">
+            <title>Database Systems</title>
+            <author nationality="egyptian">Ali Nader</author>
+
+            <!-- empty element example -->
+            <preface/>
+
+            <parts>
+                <part id="1">
+                    <title>Database Basics</title>
+
+                    <chapters>
+                        <chapter num="1" pages="30">
+                            <title>Introduction to Databases</title>
+                            <summary>What databases are and why we need them</summary>
+
+                            <sections>
+                                <section id="1.1">
+                                    <paragraph>Databases organize and store large amounts of information.</paragraph>
+                                    <paragraph>They allow efficient data retrieval and management.</paragraph>
+                                </section>
+                            </sections>
+                        </chapter>
+                    </chapters>
+                </part>
+            </parts>
+        </book>
+
+    </books>
+
+</library>
